@@ -1,1 +1,9 @@
+div
+ class trueBaseRandom
+ form
+  input
+   class searchButton
+   type submit
+   value Random 🎲
 
+script 
