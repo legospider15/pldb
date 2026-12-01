@@ -9,6 +9,7 @@ rootHeader.scroll
  class pldbHomeTitle
 
 searchForm.scroll
+randomButton.scroll
 topLangs.scroll
 topTiobeLangs.scroll
 
