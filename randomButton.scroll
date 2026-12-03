@@ -1,7 +1,12 @@
 div
  class trueBaseRandom
  form
-  input
-   class searchButton
-   type submit
-   value Random 🎲
+ onsubmit myRandomFn(); return false
+ input
+ class searchButton
+ type submit
+ value Random 🎲
+script
+ function myRandomFn() {
+ // your code here, e.g. pick random item
+ }
